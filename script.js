@@ -1,7 +1,7 @@
 let numero = Number(prompt("Insira um número inteiro"));
 
 if (isNaN(numero)) {
-    alert("você não digitou um número");
+    alert("você não digitou um número certo");
 }else{
 
     if(numero % 2 == 0) {
